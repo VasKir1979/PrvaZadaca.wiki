@@ -21,8 +21,8 @@ Here is my text about nothing.
 Welcome to the PrvaZadaca wiki!
 
 <div align="left"> 
-	<a href="https://www.youtube.com/watch?v=kqtD5dpn9C8"> 
-		<img src="https://img.youtube.com/vi/kqtD5dpn9C8/0.jpg" style="width:100%;"> 
+	<a href="https://www.youtube.com/watch?v=_a1sjfBR6SU"> 
+		<img src="https://img.youtube.com/vi/_a1sjfBR6SU/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
